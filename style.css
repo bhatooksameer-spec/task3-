@@ -1,0 +1,19 @@
+ table,tr,th,td{
+            border: 2px solid;
+        }
+        ul{
+            list-style-type: none;
+            margin-left: -40px;
+        }
+        li{
+            background-color: rgb(105, 169, 243);
+            color: blue;
+            font-size: x-large;
+            font-family: 'Times New Roman', Times, serif;
+            font-style:unset;
+        }
+        img{
+            width: 200px;
+            margin-left: 70%;
+            float:right ;
+        }
